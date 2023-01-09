@@ -6,7 +6,7 @@
 ## Video settings
 * Set your in-game aspect ratio to your target stream output, probably 16:9.
 * Set your in-game resolution to be at least the stream target resolution (probably 1920x1080 or 1280x720), to avoid blurry image.
-* Set your in-game graphics quality settings high if your PC can reach your stream output frames-per-second target (probably 60 fps) comfortably. You don't need 500 fps to spectate. Do note however that high settings might leave you more prone to mapchange crashing.
+* For nicer visual quality, set your in-game graphics quality settings high if your PC can reach your stream output target fps (probably 60 fps) comfortably. You don't need 500 fps to spectate. Do note however that high settings might leave you more prone to mapchange crashing.
 
 ## Audio settings
 * Set your in-game audio output channels to match your stream target, probably 2 channels/stereo. Downmixing surround sound to stereo can sound weird for the listener.

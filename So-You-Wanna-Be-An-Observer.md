@@ -4,7 +4,7 @@
 *A Journeyman's Guide to Competitive Neotokyo Observing in ~~Unnecessary~~ Detail*
 
 ## What's New
-* Spectate another spectator's target _(added 2023/01/13)_
+* **Spectate another spectator's target** _(added 2023/01/13)_
   * This can be useful if a caster is pointing out something, so the stream observer can just spectate that caster to see what they were speccing at that moment.
   * sm_spec_caster_slot <1-32> — Binds for spectating whatever/whomever another caster/observer is currently spectating, by slot number.
     * Index 1 will be the first caster/observer other than yourself.

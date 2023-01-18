@@ -109,7 +109,7 @@ More accurately, this bind will send your camera to newest event from the follow
 // Ask the observer plugin to send you to a point of interest.
 // Very useful if you don't know what exactly is happening,
 // but must get the camera to off-screen action ASAP.
-bind X "sm_spec_last_event"
+bind x "sm_spec_last_event"
 ```
 
 #### Other useful binds
@@ -127,16 +127,16 @@ I know some people use the numbered binds extensively, whereas I like to rely mo
 // The latch-style binds should ideally be easily accessible
 // from your movement keys finger position, since you want
 // to be able to latch smoothly from a moving camera.
-bind Z "sm_spec_latch_to_closest"
+bind z "sm_spec_latch_to_closest"
 
 // Spectate the fastest moving player.
 // Useful for latching onto a recon rush directly from free-fly mode,
 // or if a caster is calling attention to an off-screen rush.
-bind F "sm_spec_latch_to_fastest"
+bind f "sm_spec_latch_to_fastest"
 
 // Spectate the player who last got hurt.
 // Useful for flipping between duel participants' perspectives.
-bind H "sm_spec_last_hurt"
+bind h "sm_spec_last_hurt"
 
 // Bind the number keys to directly observe ten individual players.
 // Useful when you know you want to observe a specific player,
@@ -166,10 +166,10 @@ These rely on good ping to the server to actually look nice, so you probably don
 /////////////////////
 
 // Follow a live grenade's path through the air.
-bind G "sm_spec_follow_grenade"
+bind g "sm_spec_follow_grenade"
 
 // Toggle smoothly lerping between targets.
 // Could look cool in the right context,
 // although possibly very offputting if overused.
-bind L "sm_spec_toggle_lerp"
+bind l "sm_spec_toggle_lerp"
 ```

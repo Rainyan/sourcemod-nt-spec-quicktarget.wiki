@@ -64,7 +64,7 @@ To apply your player config automatically on game launch, set `+exec player` to 
 
 ### Example observer config contents
 
-Commented example config sections follow. Reader is encouraged to modify & combine the example contents to their liking. The full example config is also [available here](https://pastebin.com/8CkSXwNp).
+Commented example config sections follow. Reader is encouraged to modify & combine the example contents to their liking. The full example config is also [available here](https://pastebin.com/Zcz58mZ8).
 
 For more possible binds, see the [repo main README](https://github.com/Rainyan/sourcemod-nt-spec-quicktarget), or type `sm_binds` to the game console while connected to a tournament server.
 

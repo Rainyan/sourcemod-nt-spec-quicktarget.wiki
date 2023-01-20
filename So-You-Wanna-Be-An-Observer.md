@@ -92,6 +92,12 @@ net_graph 0
 cl_showpos 0
 ```
 
+#### Highlighting your spectator target in the overlay
+```
+// This highlights your current spectated player in the stream health overlay
+sm_setobserver
+```
+
 #### Essential binds
 Don't know the teams, don't know the map, feeling lost observing empty halls while the killfeed of unseen frags ruthlessly keeps growing?
 Worry not, for this single bind will make you look like you know what you're doing.

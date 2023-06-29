@@ -21,10 +21,10 @@ bind kp_pgdn "sm_spec_caster_slot 3"
 ## Game Video settings
 * Set your in-game aspect ratio to your target stream output, probably 16:9.
 * Set your in-game resolution to be at least the stream target resolution (probably 1920x1080 or 1280x720), to avoid blurry image.
-* For nicer visual quality, set your in-game graphics quality settings high if your PC can reach your stream output target fps (probably 60 fps) comfortably. You don't need 500 fps to spectate. Do note however that high settings might leave you more prone to mapchange crashing.
+* For nicer visual quality, set your in-game graphics quality settings high if your PC can reach your stream output target fps (probably 60 fps) comfortably. You don't need 500 fps to spectate. Do note however that high settings might leave you more prone to map-change crashing.
 
 ## Game Audio settings
-* Set your in-game audio output channels to match your stream target, probably 2 channels/stereo. Downmixing surround sound to stereo can sound weird for the listener.
+* Set your in-game audio output channels to match your stream target, probably 2 channels/stereo. Down-mixing surround sound to stereo can sound weird for the listener.
 
 ## OBS troubleshooting
 If you have trouble with stream quality or performance:
@@ -54,7 +54,7 @@ For example, to activate a config named "observer.cfg", you could type to consol
 ### Backing up an existing configuration
 If you're using any non-default options/binds for Neotokyo, you probably want to save those as a backup file first.
 
-Open the in-game console, and type `host_writeconfig player` to write your current config into a `player.cfg` file. You can replace "player" with anything you like, for example your playername.
+Open the in-game console, and type `host_writeconfig player` to write your current config into a `player.cfg` file. You can replace "player" with anything you like, for example your player name.
 
 Note that this only works if your configs folder is **not** write-protected. If it is, you'll have to undo the write protection temporarily to be able to write configs in this manner.
 
@@ -73,7 +73,7 @@ For a listing of keybind names for unusual keys/mouse buttons, see [the keys lis
 
 #### Observer specific settings
 ```
-// Set this to your own playername.
+// Set this to your own player name.
 // Convenient for getting an observer "clantag"
 // without needing to set it manually.
 name "[OBS] NeotokyoNoob"
@@ -99,7 +99,7 @@ sm_setobserver
 ```
 
 #### Essential binds
-Don't know the teams, don't know the map, feeling lost observing empty halls while the killfeed of unseen frags ruthlessly keeps growing?
+Don't know the teams, don't know the map, feeling lost observing empty halls while the kill feed of unseen frags ruthlessly keeps growing?
 Worry not, for this single bind will make you look like you know what you're doing.
 Never miss another frag.
 
@@ -146,7 +146,7 @@ bind h "sm_spec_last_hurt"
 
 // Bind the number keys to directly observe ten individual players.
 // Useful when you know you want to observe a specific player,
-// eg. because a caster is commenting something related to them.
+// e.g. because a caster is commenting something related to them.
 //   - Numbers 1-5 are always Jinrai.
 //   - Numbers 6-0 are always NSF.
 // Need to observe NSF player in a clutch? Just slap the entire 6-0 keys row!
@@ -176,6 +176,6 @@ bind g "sm_spec_follow_grenade"
 
 // Toggle smoothly lerping between targets.
 // Could look cool in the right context,
-// although possibly very offputting if overused.
+// although possibly very off-putting if overused.
 bind l "sm_spec_toggle_lerp"
 ```

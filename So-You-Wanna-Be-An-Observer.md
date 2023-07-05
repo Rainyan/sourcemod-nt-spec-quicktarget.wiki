@@ -25,7 +25,7 @@ bind kp_pgdn "sm_spec_caster_slot 3"
 * For nicer visual quality, set your in-game graphics quality settings high if your PC can reach your stream output target fps (probably 60 fps) comfortably. You don't need 500 fps to spectate. Do note however that high settings might leave you more prone to map-change crashing.
 
 ### Game Audio settings
-* Set your in-game audio output channels to match your stream target, probably 2 channels/stereo. Down-mixing surround sound to stereo can sound weird for the listener.
+* If you're using surround sound: set your in-game audio output channels to match your stream target, probably 2 channels/stereo. Down-mixing surround sound to stereo can sound weird for the listener.
 
 ## OBS troubleshooting
 If you have trouble with stream quality or performance:

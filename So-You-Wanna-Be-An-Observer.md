@@ -37,6 +37,8 @@ These game server "client cookies" can be used by observers to set a few prefere
 
 Supported values: 0 and 1. You can set these commands in the game console when connected to a tournament server. These only need to be set once per server; that particular server will then remember them for you.
 
+For maximum convenience, you can set these in your [observer config](#config).
+
 Recommended preferences:
 
 * `sm_cookies spec_autorotate 1` - Automatically rotate the camera to match the look direction of your new spectate target. This eliminates the need to rapidly turn around when switching between players facing different view angles in the map. The lack of constant spinning around makes for (imo) better viewing experience.

@@ -28,7 +28,7 @@ bind kp_pgdn "sm_spec_caster_slot 3"
 
 ## OBS troubleshooting
 If you have trouble with stream quality or performance:
-* [Twitch: Recommended encoding options (YMMV)](https://stream.twitch.tv/encoding/)
+* [Twitch: Broadcasting Guidelines (YMMV)](https://help.twitch.tv/s/article/broadcasting-guidelines)
 * [OBS: Dropped Frames And General Connection Issues](https://obsproject.com/wiki/Dropped-Frames-and-General-Connection-Issues)
 
 ## Server-stored observer preferences

@@ -124,6 +124,9 @@ bind x "sm_spec_last_event"
 #### Other useful binds
 The usefulness of these will depend on your observing style.
 I know some people use the numbered binds extensively, whereas I like to rely more on the "...\_spec\_..." commands myself.
+
+* Target by look direction: hold sprint and press mouse1. Also available as bind command: `sm_spec_latch_to_aim`
+
 ```
 //////////////////////////
 //  OFTEN USEFUL BINDS  //

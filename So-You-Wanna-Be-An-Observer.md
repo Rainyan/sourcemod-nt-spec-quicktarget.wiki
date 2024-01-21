@@ -4,18 +4,8 @@
 *A Journeyman's Guide to Competitive Neotokyo Observing in ~~Unnecessary~~ Detail*
 
 ## What's New
-* **Spectate another spectator's target** _(added 2023/01/13)_
-  * This can be useful if a caster is pointing out something, so the stream observer can just spectate that caster to see what they were speccing at that moment.
-  * sm_spec_caster_slot <1-32> — Binds for spectating whatever/whomever another caster/observer is currently spectating, by slot number.
-    * Index 1 will be the first caster/observer other than yourself.
-    * Any other casters/observers will follow in a sequential n+1 order (1, 2, 3, ... up to the maximum index of 32) Realistically you'll only need binds for the numbers of spectators expected, at most.
-    * Example binds for the numpad keys 1-3:
-```
-// Bind speccing other spectators to number pad keys 1-3
-bind kp_end "sm_spec_caster_slot 1"
-bind kp_downarrow "sm_spec_caster_slot 2"
-bind kp_pgdn "sm_spec_caster_slot 3"
-```
+* **Target players by look direction** _(added 2024/01/21)_
+  * This may be useful when targeting players from an observer overlay.
 
 ## General recommended settings
 

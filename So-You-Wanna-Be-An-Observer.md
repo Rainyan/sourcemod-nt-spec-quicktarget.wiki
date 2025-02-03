@@ -1,5 +1,5 @@
 # So You Wanna Be An Observer
-![](https://media.discordapp.net/attachments/323745005585825803/1061694304009072721/a.png)
+funny picture here
 
 *A Journeyman's Guide to Competitive Neotokyo Observing in ~~Unnecessary~~ Detail*
 
@@ -25,10 +25,12 @@
 ### Game Video settings
 * Set your in-game aspect ratio to your target stream output, probably 16:9.
 * Set your in-game resolution to be at least the stream target resolution (probably 1920x1080 or 1280x720), to avoid blurry image.
-* For nicer visual quality, set your in-game graphics quality settings high if your PC can reach your stream output target fps (probably 60 fps) comfortably. You don't need 500 fps to spectate. Do note however that high settings might leave you more prone to map-change crashing.
+  * Alternatively, aim for integer scaling between the resolutions, if you need to play at a lower resolution than stream resolution.
+* It's recommended up set the game graphics quality high if your PC can handle it with at least 60 fps.
 
 ### Game Audio settings
 * If you're using surround sound: set your in-game audio output channels to match your stream target, probably 2 channels/stereo. Down-mixing surround sound to stereo can sound weird for the listener.
+* If you have a sound EQ or similar active, consider disabling it, as it might sound strange on the viewer's audio setup.
 
 ## OBS troubleshooting
 If you have trouble with stream quality or performance:
@@ -43,8 +45,6 @@ Supported values: 0 and 1. You can set these commands in the game console when c
 For maximum convenience, you can set these in your [observer config](#config).
 
 Recommended preferences:
-
-* `sm_cookies spec_autorotate 1` - Automatically rotate the camera to match the look direction of your new spectate target. This eliminates the need to rapidly turn around when switching between players facing different view angles in the map. The lack of constant spinning around makes for (imo) better viewing experience.
 
 * `sm_cookies spec_newround_ghost 1` - Automatically spectate a spawning ghost. This can be nice for presenting the new round's ghost position to viewers, although you'll have to then manually switch away from this camera angle as players spawn in.
 
@@ -105,11 +105,7 @@ sm_setobserver
 ```
 
 #### Essential binds
-Don't know the teams, don't know the map, feeling lost observing empty halls while the kill feed of unseen frags ruthlessly keeps growing?
-Worry not, for this single bind will make you look like you know what you're doing.
-Never miss another frag.
-
-More accurately, this bind will send your camera to newest event from the following:
+This bind will send your camera to newest event from the following:
 * Player who did damage
 * Player who got a kill
 * Player who picked up the ghost
@@ -156,9 +152,7 @@ bind h "sm_spec_last_hurt"
 // Bind the number keys to directly observe ten individual players.
 // Useful when you know you want to observe a specific player,
 // e.g. because a caster is commenting something related to them.
-//   - Numbers 1-5 are always Jinrai.
-//   - Numbers 6-0 are always NSF.
-// Need to observe NSF player in a clutch? Just slap the entire 6-0 keys row!
+//   - Numbers 1-5 are always Jinrai, and numbers 6-0 are always NSF.
 bind 1 "slot1; sm_spec_slot 1"
 bind 2 "slot2; sm_spec_slot 2"
 bind 3 "slot3; sm_spec_slot 3"
@@ -171,14 +165,15 @@ bind 9 "slot9; sm_spec_slot 9"
 bind 0 "slot10; sm_spec_slot 10"
 ```
 
-#### Flexing binds
+#### Fancy binds
 Pull off one of these and become the coolest observer in the block.
 
-These rely on good ping to the server to actually look nice, so you probably don't want to attempt these intercontinentally.
+Consider these experimental, and probably best used sparingly.
+Some of them rely on good server ping to look nice.
 ```
-/////////////////////
-//  FLEXING BINDS  //
-/////////////////////
+///////////////////
+//  FANCY BINDS  //
+///////////////////
 
 // Follow a live grenade's path through the air.
 bind g "sm_spec_follow_grenade"
@@ -188,3 +183,7 @@ bind g "sm_spec_follow_grenade"
 // although possibly very off-putting if overused.
 bind l "sm_spec_toggle_lerp"
 ```
+
+Other fancy binds:
+* Try holding your `+thermoptic` key whilst in free-fly mode for an orbit camera.
+* Try binding `+up` and `+down` to use vertical camera motion.

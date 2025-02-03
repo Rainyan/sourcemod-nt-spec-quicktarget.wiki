@@ -4,6 +4,8 @@ funny picture here
 *A Journeyman's Guide to Competitive Neotokyo Observing in ~~Unnecessary~~ Detail*
 
 ## What's New
+Please refer to the [main README](https://github.com/Rainyan/sourcemod-nt-spec-quicktarget) doc for detailed instructions on how to use the new features.
+
 ### 2025
 * **Autorotate default change** _(changed 2025/02/03)_
   * The camera auto-rotate is now enabled by default, and can be explicitly disabled via the cookie.

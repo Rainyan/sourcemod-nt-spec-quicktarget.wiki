@@ -7,6 +7,12 @@
 * **Autorotate default change** _(changed 2025/02/03)_
   * The camera auto-rotate is now enabled by default, and can be explicitly disabled via the cookie.
   * Bugs with the rotate mode and the cookie reading were also fixed.
+* **Per-client camera lerp control** _(added 2025/02/03)_
+  * The camera lerp cvar has been converted into per-client `spec_lerp_scale` cookie,
+    for improved control over the lerp effect.
+* **Teleport binds support** _(added 2025/02/02)_
+  * Observers may teleport using `sm_spec_pos` binds for preconfigured camera shots.
+  * Smoothed transitions are also supported with the `sm_spec_lerpto` binds.
 * **Camera orbit** _(added 2025/02/02)_
   * Holding `+thermoptic` whilst in free-fly mode can be used to orbit the camera, similar to the player-follow mode.
 * **Vertical camera movement** _(added 2025/02/02)_

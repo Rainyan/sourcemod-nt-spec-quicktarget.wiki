@@ -4,6 +4,7 @@ funny picture here
 *A Journeyman's Guide to Competitive Neotokyo Observing in ~~Unnecessary~~ Detail*
 
 ## What's New
+### 2025
 * **Autorotate default change** _(changed 2025/02/03)_
   * The camera auto-rotate is now enabled by default, and can be explicitly disabled via the cookie.
   * Bugs with the rotate mode and the cookie reading were also fixed.
@@ -17,6 +18,7 @@ funny picture here
   * Holding `+thermoptic` whilst in free-fly mode can be used to orbit the camera, similar to the player-follow mode.
 * **Vertical camera movement** _(added 2025/02/02)_
   * Support was added for the `+up` and `+down` binds to allow up/down camera motion.
+### 2024
 * **Target players by look direction** _(added 2024/01/21)_
   * This may be useful when targeting players from an observer overlay.
 
